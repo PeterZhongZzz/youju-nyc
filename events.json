@@ -1,0 +1,559 @@
+{
+ "events": [
+  {
+   "id": "tu-drink-05",
+   "title": "盲盒酒局：跨年倒数夜",
+   "date": "2026-12-31",
+   "start": "22:00",
+   "end": "",
+   "venue": "确认后公布地址",
+   "area": "曼哈顿",
+   "city": "New York",
+   "host": "Table Unknown",
+   "price": "$20，酒水另付",
+   "url": "https://luma.com/9mn7kb7x",
+   "category": "饭局聚会",
+   "blurb": "跨年夜的小组酒局，按兴趣把五到七位陌生人分到一桌，聊聊过去一年，再一起倒数。",
+   "notes": [
+    "需要主办方审核，配桌成功才扣款",
+    "满 21 岁",
+    "页面写 22:00 开始，主办方日历写 20:30，以确认通知为准"
+   ],
+   "featured": true,
+   "checked": "2026年12月30日"
+  },
+  {
+   "id": "929-nye",
+   "title": "华语流行对战粤语流行跨年夜",
+   "date": "2026-12-31",
+   "start": "22:00",
+   "end": "02:00",
+   "venue": "56 E 41st St, Hue House",
+   "area": "Midtown East",
+   "city": "New York",
+   "host": "929",
+   "price": "早鸟 $68，普通票 $75",
+   "url": "https://ma.to/event/mando-pop-vs-canto-pop-nye-31-dec-2026",
+   "category": "音乐现场",
+   "blurb": "五位 DJ 分成国语和粤语两边轮流放歌，周杰伦、陈奕迅、蔡依林都在歌单里，还有台式夜市小吃。",
+   "notes": [
+    "票里含六枚代币",
+    "可能另收手续费和税"
+   ],
+   "featured": true,
+   "checked": "2026年12月30日"
+  },
+  {
+   "id": "tu-dinner-27",
+   "title": "盲盒饭局：2027年的第一顿饭",
+   "date": "2027-01-01",
+   "start": "19:00",
+   "end": "21:00",
+   "venue": "确认后公布餐厅",
+   "area": "曼哈顿",
+   "city": "New York",
+   "host": "Table Unknown",
+   "price": "$20，餐费另付",
+   "url": "https://luma.com/ps88zrfm",
+   "category": "饭局聚会",
+   "blurb": "元旦当晚的陌生人拼桌晚餐，每桌五到七人，聊新一年的期待，也聊想改掉的习惯。",
+   "notes": [
+    "需要主办方审核，配桌成功才扣款"
+   ],
+   "featured": true,
+   "checked": "2026年12月30日"
+  },
+  {
+   "id": "crazylaugh-201",
+   "title": "2027第一笑：中文脱口秀开放麦",
+   "date": "2027-01-02",
+   "start": "14:00",
+   "end": "15:30",
+   "venue": "12 Saint Marks Pl, St. Marks Comedy Club",
+   "area": "East Village",
+   "city": "New York",
+   "host": "拉疯喜剧",
+   "price": "$9.57 起",
+   "url": "https://www.eventbrite.com/e/2027crazylaugh-nyc-open-mic-no-201-tickets-2008090845776",
+   "category": "脱口秀演出",
+   "blurb": "拉疯喜剧的新年第一场中文开放麦，也是他们在纽约的第 201 场。",
+   "notes": [
+    "13:30 入场"
+   ],
+   "featured": true,
+   "checked": "2026年12月30日"
+  },
+  {
+   "id": "crazylaugh-podcast",
+   "title": "播客现场录制：海归还是归海",
+   "date": "2027-01-03",
+   "start": "16:00",
+   "end": "18:00",
+   "venue": "318 W 53rd St, Broadway Comedy Club",
+   "area": "Hell's Kitchen",
+   "city": "New York",
+   "host": "拉疯喜剧",
+   "price": "$28 起",
+   "url": "https://www.eventbrite.com/e/wendy-tickets-2008122884605",
+   "category": "脱口秀演出",
+   "blurb": "《唠点扭腰嗑》中文播客现场录制，嘉宾馒酱Wendy和纽约缺德舅，聊回国还是留下。",
+   "notes": [
+    "现场最低消费一杯饮料",
+    "建议提前半小时到"
+   ],
+   "featured": true,
+   "checked": "2026年12月30日"
+  },
+  {
+   "id": "tu-dinner-28",
+   "title": "盲盒饭局：下班小聚科技大厂局",
+   "date": "2027-01-06",
+   "start": "19:00",
+   "end": "21:00",
+   "venue": "确认后公布餐厅",
+   "area": "曼哈顿",
+   "city": "New York",
+   "host": "Table Unknown",
+   "price": "$20，餐费另付",
+   "url": "https://luma.com/mvcyuoy2",
+   "category": "饭局聚会",
+   "blurb": "给科技从业者的下班晚餐，每桌五到七人，聊工作以外的生活，不谈招聘。",
+   "notes": [
+    "需要主办方审核，配桌成功才扣款",
+    "主要面向在纽约科技行业工作的人"
+   ],
+   "featured": false,
+   "checked": "2026年12月30日"
+  },
+  {
+   "id": "accent-film",
+   "title": "重音社纽约观影夜",
+   "date": "2027-01-08",
+   "start": "18:30",
+   "end": "20:30",
+   "venue": "89 5th Ave #702, 重音社",
+   "area": "Flatiron",
+   "city": "New York",
+   "host": "重音社",
+   "price": "",
+   "url": "https://luma.com/accentisa-4q44",
+   "category": "电影展览",
+   "blurb": "在第五大道的中文书店里看一场电影，重音社和 ShadowLightNewYork 合办。",
+   "notes": [
+    "片名、票价和语言还没公布，报名前先看一眼原页面"
+   ],
+   "featured": false,
+   "checked": "2026年12月30日"
+  },
+  {
+   "id": "tu-dinner-29",
+   "title": "盲盒饭局：恋爱脑康复中心",
+   "date": "2027-01-08",
+   "start": "19:00",
+   "end": "21:00",
+   "venue": "确认后公布餐厅",
+   "area": "曼哈顿",
+   "city": "New York",
+   "host": "Table Unknown",
+   "price": "$20，餐费另付",
+   "url": "https://luma.com/7kotanac",
+   "category": "饭局聚会",
+   "blurb": "以感情经历为主题的小组晚餐，聊约会里的红旗绿旗，和在纽约谈恋爱的难处。",
+   "notes": [
+    "需要主办方审核，配桌成功才扣款",
+    "主办方说明这不是相亲局，有伴侣也能来"
+   ],
+   "featured": true,
+   "checked": "2026年12月30日"
+  },
+  {
+   "id": "liubai-liberty",
+   "title": "《论自由》共读",
+   "date": "2027-01-09",
+   "start": "14:30",
+   "end": "16:30",
+   "venue": "报名后公布地址",
+   "area": "SoHo",
+   "city": "New York",
+   "host": "留白读书会",
+   "price": "",
+   "url": "https://luma.com/x7py1kyh",
+   "category": "文化读书",
+   "blurb": "中文共读约翰·穆勒的《论自由》，讨论个人自由的边界。",
+   "notes": [
+    "12 月 30 日查看时名额已接近满",
+    "需要审核，要求提前读完"
+   ],
+   "featured": false,
+   "checked": "2026年12月30日"
+  },
+  {
+   "id": "xinsheng-pop",
+   "title": "曼哈顿流行合唱团开放日",
+   "date": "2027-01-09",
+   "start": "16:00",
+   "end": "17:00",
+   "venue": "306 W 38th St, 17th Floor",
+   "area": "Midtown",
+   "city": "New York",
+   "host": "心声合唱团",
+   "price": "随心付，建议 $25",
+   "url": "https://luma.com/eo2ud6ct",
+   "category": "音乐现场",
+   "blurb": "先来唱一次，再决定要不要加入。春季团每周六下午排练，4 月 18 日演出。",
+   "notes": [
+    "需要主办方审核"
+   ],
+   "featured": true,
+   "checked": "2026年12月30日"
+  },
+  {
+   "id": "crazylaugh-202",
+   "title": "中文脱口秀开放麦第202场",
+   "date": "2027-01-10",
+   "start": "16:00",
+   "end": "18:00",
+   "venue": "318 W 53rd St, Broadway Comedy Club",
+   "area": "Hell's Kitchen",
+   "city": "New York",
+   "host": "拉疯喜剧",
+   "price": "$9.57 起",
+   "url": "https://www.eventbrite.com/e/crazylaugh-open-mic-no-202-at-broadway-comedy-club-tickets-2008110807482",
+   "category": "脱口秀演出",
+   "blurb": "拉疯喜剧的中文开放麦，周日下午在中城，新老演员轮番上台。",
+   "notes": [
+    "15:30 入场",
+    "现场最低消费一杯饮料",
+    "不退票"
+   ],
+   "featured": false,
+   "checked": "2026年12月30日"
+  },
+  {
+   "id": "tu-singles-04",
+   "title": "纽约心动盲盒：First Love Cocktail Night",
+   "date": "2027-01-13",
+   "start": "19:00",
+   "end": "21:00",
+   "venue": "确认后公布地址",
+   "area": "曼哈顿",
+   "city": "New York",
+   "host": "Table Unknown",
+   "price": "早鸟 $48，普通票 $58",
+   "url": "https://luma.com/51155nkl",
+   "category": "单身交友",
+   "blurb": "二十人的单身鸡尾酒夜，十轮一对一，每轮八分钟，双方都有意才会互相通知。",
+   "notes": [
+    "早鸟价到 1 月 1 日 17:00",
+    "报名 1 月 12 日 17:00 截止，需要审核",
+    "满 21 岁，带有效证件",
+    "票价含一杯鸡尾酒"
+   ],
+   "featured": true,
+   "checked": "2026年12月30日"
+  },
+  {
+   "id": "xinsheng-musical",
+   "title": "闪闪音乐剧团与混声团开放日",
+   "date": "2027-01-13",
+   "start": "19:00",
+   "end": "",
+   "venue": "306 W 38th St, 17th Floor",
+   "area": "Midtown",
+   "city": "New York",
+   "host": "心声合唱团",
+   "price": "随心付，建议 $25",
+   "url": "https://luma.com/7wuxwahs",
+   "category": "音乐现场",
+   "blurb": "想唱音乐剧或四部混声的可以来试唱，喜欢再报名春季团。",
+   "notes": [
+    "结束时间见报名页"
+   ],
+   "featured": false,
+   "checked": "2026年12月30日"
+  },
+  {
+   "id": "faye-wong",
+   "title": "April Wu 唱王菲",
+   "date": "2027-01-13",
+   "start": "19:00",
+   "end": "20:15",
+   "venue": "1241 Flushing Ave, The Red Pavilion",
+   "area": "Bushwick",
+   "city": "Brooklyn",
+   "host": "The Red Pavilion",
+   "price": "",
+   "url": "https://www.viewcy.com/event/only_love_strangers_2",
+   "category": "音乐现场",
+   "blurb": "April Wu 和乐队重新演绎王菲的歌，在布鲁克林的 The Red Pavilion。",
+   "notes": [
+    "18:45 入场，不退票",
+    "地址是布鲁克林的 Flushing Ave，不在法拉盛",
+    "页面为英文，票价见原页面"
+   ],
+   "featured": false,
+   "checked": "2026年12月30日"
+  },
+  {
+   "id": "liubai-galaxy",
+   "title": "《银河铁道之夜》共读",
+   "date": "2027-01-16",
+   "start": "14:30",
+   "end": "16:30",
+   "venue": "555 Broadway, Capital One Café",
+   "area": "SoHo",
+   "city": "New York",
+   "host": "留白读书会",
+   "price": "",
+   "url": "https://luma.com/8ddtm4tr",
+   "category": "文化读书",
+   "blurb": "中文共读宫泽贤治的《银河铁道之夜》，约三小时能读完，欢迎不同角度的解读。",
+   "notes": [
+    "名额已满，可以排候补",
+    "要求提前读完"
+   ],
+   "featured": false,
+   "checked": "2026年12月30日"
+  },
+  {
+   "id": "tu-dinner-30",
+   "title": "盲盒饭局：成年人兴趣重启计划",
+   "date": "2027-01-16",
+   "start": "19:00",
+   "end": "21:00",
+   "venue": "确认后公布餐厅",
+   "area": "曼哈顿",
+   "city": "New York",
+   "host": "Table Unknown",
+   "price": "$20，餐费另付",
+   "url": "https://luma.com/c0f8z3bj",
+   "category": "饭局聚会",
+   "blurb": "按兴趣拼桌的晚餐，每桌五到七人，聊搁置很久的爱好，和本地能参加的课程社群。",
+   "notes": [
+    "需要主办方审核，配桌成功才扣款"
+   ],
+   "featured": true,
+   "checked": "2026年12月30日"
+  },
+  {
+   "id": "rachel47",
+   "title": "Rachel47《精卫X海》中文专场",
+   "date": "2027-01-23",
+   "start": "20:00",
+   "end": "21:30",
+   "venue": "129 W 67th St, Merkin Hall",
+   "area": "Lincoln Square",
+   "city": "New York",
+   "host": "拉疯喜剧",
+   "price": "见剧场官网",
+   "url": "https://www.eventbrite.com/e/rachel47x-tickets-2005912654748",
+   "category": "脱口秀演出",
+   "blurb": "Rachel47 的中文单口专场，巡演纽约收官站，在上西区的 Merkin Hall。",
+   "notes": [
+    "19:30 入场",
+    "主办方说明要去剧场官网购票，别按 Eventbrite 上的标价买"
+   ],
+   "featured": true,
+   "checked": "2026年12月30日"
+  },
+  {
+   "id": "liubai-writing",
+   "title": "中文写作交换夜",
+   "date": "2027-01-24",
+   "start": "14:30",
+   "end": "16:30",
+   "venue": "555 Broadway, Capital One Café",
+   "area": "SoHo",
+   "city": "New York",
+   "host": "留白读书会",
+   "price": "$10 起",
+   "url": "https://luma.com/nx9f13op",
+   "category": "文化读书",
+   "blurb": "六到十人的中文写作交流，提前投稿，现场随机抽读三篇，作者可以匿名。",
+   "notes": [
+    "名额已满，可以排候补",
+    "提前 48 小时交稿"
+   ],
+   "featured": false,
+   "checked": "2026年12月30日"
+  },
+  {
+   "id": "liubai-android",
+   "title": "《银翼杀手》原著共读",
+   "date": "2027-01-30",
+   "start": "14:30",
+   "end": "17:00",
+   "venue": "报名后公布地址",
+   "area": "SoHo",
+   "city": "New York",
+   "host": "留白读书会",
+   "price": "$5",
+   "url": "https://luma.com/frimayod",
+   "category": "文化读书",
+   "blurb": "共读菲利普·迪克的科幻小说，聊共情、记忆的真假，和人工智能时代怎么理解人。",
+   "notes": [
+    "名额已满，可以排候补",
+    "要求提前读完"
+   ],
+   "featured": false,
+   "checked": "2026年12月30日"
+  },
+  {
+   "id": "hotsour-date-01-01",
+   "title": "蒙眼约会现场秀《我们约会吧》",
+   "date": "2027-01-01",
+   "start": "19:30",
+   "end": "",
+   "venue": "62 William St",
+   "area": "Financial District",
+   "city": "New York",
+   "host": "酸辣喜剧",
+   "price": "$23.18 起",
+   "url": "https://www.eventbrite.com/e/speed-dating-show-comedy-tickets-2007339948823",
+   "category": "单身交友",
+   "blurb": "蒙眼相亲加喜剧的现场秀，嘉宾先聊天，愿意继续才摘眼罩，观众可以提问。",
+   "notes": [
+    "主办方写明每周五演出，下单时确认选的是这一天",
+    "入场即同意现场录影",
+    "页面另写了 358 W 44th St，以票面地址为准"
+   ],
+   "featured": false,
+   "checked": "2026年12月30日"
+  },
+  {
+   "id": "hotsour-date-01-08",
+   "title": "蒙眼约会现场秀《我们约会吧》",
+   "date": "2027-01-08",
+   "start": "19:30",
+   "end": "",
+   "venue": "62 William St",
+   "area": "Financial District",
+   "city": "New York",
+   "host": "酸辣喜剧",
+   "price": "$23.18 起",
+   "url": "https://www.eventbrite.com/e/speed-dating-show-comedy-tickets-2007339948823",
+   "category": "单身交友",
+   "blurb": "蒙眼相亲加喜剧的现场秀，嘉宾先聊天，愿意继续才摘眼罩，观众可以提问。",
+   "notes": [
+    "主办方写明每周五演出，下单时确认选的是这一天",
+    "入场即同意现场录影",
+    "页面另写了 358 W 44th St，以票面地址为准"
+   ],
+   "featured": false,
+   "checked": "2026年12月30日"
+  },
+  {
+   "id": "hotsour-date-01-15",
+   "title": "蒙眼约会现场秀《我们约会吧》",
+   "date": "2027-01-15",
+   "start": "19:30",
+   "end": "",
+   "venue": "62 William St",
+   "area": "Financial District",
+   "city": "New York",
+   "host": "酸辣喜剧",
+   "price": "$23.18 起",
+   "url": "https://www.eventbrite.com/e/speed-dating-show-comedy-tickets-2007339948823",
+   "category": "单身交友",
+   "blurb": "蒙眼相亲加喜剧的现场秀，嘉宾先聊天，愿意继续才摘眼罩，观众可以提问。",
+   "notes": [
+    "主办方写明每周五演出，下单时确认选的是这一天",
+    "入场即同意现场录影",
+    "页面另写了 358 W 44th St，以票面地址为准"
+   ],
+   "featured": false,
+   "checked": "2026年12月30日"
+  },
+  {
+   "id": "hotsour-date-01-22",
+   "title": "蒙眼约会现场秀《我们约会吧》",
+   "date": "2027-01-22",
+   "start": "19:30",
+   "end": "",
+   "venue": "62 William St",
+   "area": "Financial District",
+   "city": "New York",
+   "host": "酸辣喜剧",
+   "price": "$23.18 起",
+   "url": "https://www.eventbrite.com/e/speed-dating-show-comedy-tickets-2007339948823",
+   "category": "单身交友",
+   "blurb": "蒙眼相亲加喜剧的现场秀，嘉宾先聊天，愿意继续才摘眼罩，观众可以提问。",
+   "notes": [
+    "主办方写明每周五演出，下单时确认选的是这一天",
+    "入场即同意现场录影",
+    "页面另写了 358 W 44th St，以票面地址为准"
+   ],
+   "featured": false,
+   "checked": "2026年12月30日"
+  },
+  {
+   "id": "hotsour-date-01-29",
+   "title": "蒙眼约会现场秀《我们约会吧》",
+   "date": "2027-01-29",
+   "start": "19:30",
+   "end": "",
+   "venue": "62 William St",
+   "area": "Financial District",
+   "city": "New York",
+   "host": "酸辣喜剧",
+   "price": "$23.18 起",
+   "url": "https://www.eventbrite.com/e/speed-dating-show-comedy-tickets-2007339948823",
+   "category": "单身交友",
+   "blurb": "蒙眼相亲加喜剧的现场秀，嘉宾先聊天，愿意继续才摘眼罩，观众可以提问。",
+   "notes": [
+    "主办方写明每周五演出，下单时确认选的是这一天",
+    "入场即同意现场录影",
+    "页面另写了 358 W 44th St，以票面地址为准"
+   ],
+   "featured": false,
+   "checked": "2026年12月30日"
+  }
+ ],
+ "hosts": [
+  {
+   "name": "Table Unknown",
+   "about": "按兴趣配桌的中文盲盒饭局、酒局和单身夜。",
+   "url": "https://luma.com/tableunknown"
+  },
+  {
+   "name": "拉疯喜剧",
+   "about": "纽约中文脱口秀厂牌，常办开放麦和专场。",
+   "url": "https://www.eventbrite.com/o/crazylaugh-comedy-48285749693"
+  },
+  {
+   "name": "留白读书会",
+   "about": "2023 年成立的纽约中文读书会，办过一百多场。",
+   "url": "https://luma.com/parenthesis"
+  },
+  {
+   "name": "重音社",
+   "about": "第五大道上的中文书店，有放映、讲座和桌游。",
+   "url": "https://luma.com/accentaccent"
+  },
+  {
+   "name": "心声合唱团",
+   "about": "华语合唱团，有流行、音乐剧和混声三个方向。",
+   "url": "https://luma.com/calendar/cal-sO1FL8RKD7F8Gcy"
+  },
+  {
+   "name": "酸辣喜剧",
+   "about": "中文喜剧和相亲互动秀，每周五在金融区。",
+   "url": "https://www.eventbrite.com/o/46805651023"
+  },
+  {
+   "name": "929",
+   "about": "中城的华语流行酒吧，放国语和粤语老歌。",
+   "url": "https://ma.to/event/mando-pop-vs-canto-pop-nye-31-dec-2026"
+  },
+  {
+   "name": "第七感研究所",
+   "about": "曼哈顿的剧本杀店，也有狼人杀和血染钟楼。",
+   "url": "https://www.sense7lab.com/"
+  },
+  {
+   "name": "幽默小区",
+   "about": "2013 年从北京起家的脱口秀俱乐部，现在也在纽约。",
+   "url": "https://www.eventbrite.com/o/the-humor-section-120890653107"
+  }
+ ]
+}
