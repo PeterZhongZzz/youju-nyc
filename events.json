@@ -507,6 +507,110 @@
    ],
    "featured": false,
    "checked": "2026年12月30日"
+  },
+  {
+   "id": "compango-0103",
+   "title": "新年 Coffee Chat 和 Bingo 局",
+   "date": "2027-01-03",
+   "start": "14:00",
+   "end": "15:30",
+   "venue": "报名后公布地址",
+   "area": "",
+   "city": "New York",
+   "host": "Compango 北美轻社交",
+   "price": "含饮品，价格问主办方",
+   "url": "https://www.xiaohongshu.com/search_result?keyword=Compango%E5%8C%97%E7%BE%8E%E8%BD%BB%E7%A4%BE%E4%BA%A4",
+   "category": "饭局聚会",
+   "blurb": "2027 年第一个周末的咖啡小局，边玩新年 Bingo 边聊今年想做的事，一个人来也可以。",
+   "notes": [
+    "在小红书私信主办方报名，需要登录小红书查看"
+   ],
+   "featured": true,
+   "checked": "2026年12月30日"
+  },
+  {
+   "id": "hibox-0101",
+   "title": "盲盒饭局：十二星座轻游戏局",
+   "date": "2027-01-01",
+   "start": "19:00",
+   "end": "",
+   "venue": "前一天公布餐厅",
+   "area": "",
+   "city": "New York",
+   "host": "HiBox",
+   "price": "价格问主办方",
+   "url": "https://www.xiaohongshu.com/search_result?keyword=HiBox%20%E7%BA%BD%E7%BA%A6%E7%9B%B2%E7%9B%92%E9%A5%AD%E5%B1%80",
+   "category": "饭局聚会",
+   "blurb": "每人抽一张星座卡开场，按问卷配桌，五到八人一桌，散场前猜猜别人拿的是哪张。",
+   "notes": [
+    "正文写 19:00，海报写 20:00，报名时先问清楚",
+    "在小红书私信主办方报名，需要登录小红书查看"
+   ],
+   "featured": false,
+   "checked": "2026年12月30日"
+  },
+  {
+   "id": "mimi-0103",
+   "title": "植物拓染日历工作坊",
+   "date": "2027-01-03",
+   "start": "12:00",
+   "end": "15:00",
+   "venue": "43-32 22nd St, Unit 301-A",
+   "area": "Long Island City",
+   "city": "Queens",
+   "host": "Mimi Circle 手作俱乐部",
+   "price": "见报名页",
+   "url": "https://luma.com/mimicircle",
+   "category": "手作美食",
+   "blurb": "用植物拓染做一本自己的 2027 日历，有现场示范和全程指导。",
+   "notes": [
+    "场地在长岛市",
+    "以主办方 Luma 页面的场次为准"
+   ],
+   "featured": false,
+   "checked": "2026年12月30日"
+  },
+  {
+   "id": "mimi-0110",
+   "title": "复古编织木凳工作坊",
+   "date": "2027-01-10",
+   "start": "12:00",
+   "end": "15:00",
+   "venue": "43-32 22nd St, Unit 301-A",
+   "area": "Long Island City",
+   "city": "Queens",
+   "host": "Mimi Circle 手作俱乐部",
+   "price": "见报名页",
+   "url": "https://luma.com/mimicircle",
+   "category": "手作美食",
+   "blurb": "亲手编一张真能坐的小木凳，做完带回家。",
+   "notes": [
+    "场地在长岛市",
+    "以主办方 Luma 页面的场次为准"
+   ],
+   "featured": true,
+   "checked": "2026年12月30日"
+  },
+  {
+   "id": "mimi-0115",
+   "title": "冰淇淋创意插花烛光场",
+   "date": "2027-01-15",
+   "start": "19:00",
+   "end": "21:00",
+   "venue": "43-32 22nd St, Unit 301-A",
+   "area": "Long Island City",
+   "city": "Queens",
+   "host": "Mimi Circle 手作俱乐部",
+   "price": "见报名页",
+   "url": "https://luma.com/mimicircle",
+   "category": "手作美食",
+   "blurb": "在冰淇淋造型的陶瓷花瓶里插花，花瓶和鲜花都能带走。",
+   "notes": [
+    "场地在长岛市",
+    "帖子正文日期写成 12 月 15 日，主办方日历图是 1 月 15 日，报名前核对"
+   ],
+   "featured": false,
+   "checked": "2026年12月30日"
   }
  ],
  "hosts": [
@@ -514,6 +618,21 @@
    "name": "Table Unknown",
    "about": "按兴趣配桌的中文盲盒饭局、酒局和单身夜。",
    "url": "https://luma.com/tableunknown"
+  },
+  {
+   "name": "Compango 北美轻社交",
+   "about": "纽约和新泽西的咖啡局、饭局和周末活动，常办。",
+   "url": "https://www.xiaohongshu.com/search_result?keyword=Compango%E5%8C%97%E7%BE%8E%E8%BD%BB%E7%A4%BE%E4%BA%A4"
+  },
+  {
+   "name": "Mimi Circle 手作俱乐部",
+   "about": "长岛市的手作工作坊，每周末开放。",
+   "url": "https://luma.com/mimicircle"
+  },
+  {
+   "name": "HiBox",
+   "about": "纽约中文盲盒饭局。",
+   "url": "https://www.xiaohongshu.com/search_result?keyword=HiBox%20%E7%BA%BD%E7%BA%A6%E7%9B%B2%E7%9B%92%E9%A5%AD%E5%B1%80"
   },
   {
    "name": "拉疯喜剧",
