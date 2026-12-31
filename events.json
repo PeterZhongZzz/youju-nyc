@@ -614,134 +614,6 @@
    "checked": "2026年12月30日"
   },
   {
-   "id": "jcs-0101",
-   "title": "新年第一跑：20.27 公里",
-   "date": "2027-01-01",
-   "start": "07:30",
-   "end": "",
-   "venue": "Grove St 麦当劳门口集合",
-   "area": "Grove Street",
-   "city": "Jersey City",
-   "state": "NJ",
-   "host": "Jersey City Squad",
-   "price": "页面未写收费",
-   "url": "https://www.xiaohongshu.com/search_result?keyword=Jersey%20City%20Squad",
-   "category": "运动户外",
-   "blurb": "从 Jersey City 沿河跑到 Hoboken 和 Weehawken 再折返，全程 20.27 公里，不拼配速。",
-   "notes": [
-    "距离较长，适合有长跑基础的人",
-    "在小红书联系主办方报名，需要登录小红书查看"
-   ],
-   "featured": true,
-   "checked": "2026年12月30日"
-  },
-  {
-   "id": "newbee-0101",
-   "title": "中央公园元旦新年跑",
-   "date": "2027-01-01",
-   "start": "08:30",
-   "end": "",
-   "venue": "240 Central Park S, Starbucks 集合",
-   "area": "Central Park",
-   "city": "New York",
-   "host": "纽约新蜂跑团",
-   "price": "页面未写收费",
-   "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%BA%BD%E7%BA%A6%E6%96%B0%E8%9C%82%E8%B7%91%E5%9B%A2",
-   "category": "运动户外",
-   "blurb": "元旦早上在中央公园跑步迎新年，有四条路线，最短约 2 英里，欢迎新人。",
-   "notes": [
-    "四条路线：20.27 英里、20.27 公里、10 公里、2.027 英里",
-    "在小红书原帖下面留言报名，需要登录小红书查看",
-    "注意保暖，自己带水"
-   ],
-   "featured": true,
-   "checked": "2026年12月30日"
-  },
-  {
-   "id": "newbee-0103",
-   "title": "周日中央公园晨跑",
-   "date": "2027-01-03",
-   "start": "07:30",
-   "end": "10:30",
-   "venue": "Columbus Circle, Whole Foods 电梯口集合",
-   "area": "Central Park",
-   "city": "New York",
-   "host": "纽约新蜂跑团",
-   "price": "页面未写收费",
-   "url": "https://www.heylo.com/event/6fa0a6a0-20b7-4615-9a92-25d55f6e1fb9",
-   "category": "运动户外",
-   "blurb": "华人跑团的周日固定团跑，前十分钟一起热身，之后按自己的距离和配速跑。",
-   "notes": [
-    "7:35 准时出发",
-    "在 Heylo 页面登记"
-   ],
-   "featured": false,
-   "checked": "2026年12月30日"
-  },
-  {
-   "id": "newbee-0106",
-   "title": "周三晚中央公园团跑",
-   "date": "2027-01-06",
-   "start": "18:30",
-   "end": "19:45",
-   "venue": "Maine Monument 雕像前集合",
-   "area": "Central Park",
-   "city": "New York",
-   "host": "纽约新蜂跑团",
-   "price": "页面未写收费",
-   "url": "https://www.heylo.com/event/91eb9812-f58b-44c5-8aa9-ca352a75c3f6",
-   "category": "运动户外",
-   "blurb": "下班后绕中央公园跑一圈，约 6 英里，可以少跑，从新手到快组分四档配速。",
-   "notes": [
-    "需要先加入跑团的 Heylo 群组，由管理员通过",
-    "新手组每英里 11 到 12 分钟"
-   ],
-   "featured": false,
-   "checked": "2026年12月30日"
-  },
-  {
-   "id": "newbee-jc-0108",
-   "title": "Jersey City 周五晨跑",
-   "date": "2027-01-08",
-   "start": "07:00",
-   "end": "09:30",
-   "venue": "56 Christopher Columbus Dr, Chase Bank 门口集合",
-   "area": "Downtown Jersey City",
-   "city": "Jersey City",
-   "state": "NJ",
-   "host": "纽约新蜂跑团",
-   "price": "页面未写收费",
-   "url": "https://www.heylo.com/event/c8481d6e-6c78-4f85-9e05-6a8408fa3575",
-   "category": "运动户外",
-   "blurb": "新蜂跑团在 Jersey City 的周五早晨团跑，跑友会写上当天路线，方便结伴。",
-   "notes": [
-    "在 Heylo 页面登记"
-   ],
-   "featured": true,
-   "checked": "2026年12月30日"
-  },
-  {
-   "id": "newbee-0110",
-   "title": "周日中央公园晨跑",
-   "date": "2027-01-10",
-   "start": "07:30",
-   "end": "10:30",
-   "venue": "Columbus Circle, Whole Foods 电梯口集合",
-   "area": "Central Park",
-   "city": "New York",
-   "host": "纽约新蜂跑团",
-   "price": "页面未写收费",
-   "url": "https://www.heylo.com/event/e2c6c0f9-5f12-49a3-af38-f9c8794405e7",
-   "category": "运动户外",
-   "blurb": "华人跑团的周日固定团跑，前十分钟一起热身，之后按自己的距离和配速跑。",
-   "notes": [
-    "7:35 准时出发",
-    "在 Heylo 页面登记"
-   ],
-   "featured": false,
-   "checked": "2026年12月30日"
-  },
-  {
    "id": "hibox-0106",
    "title": "盲盒酒局：MBTI 谁是卧底",
    "date": "2027-01-06",
@@ -826,28 +698,6 @@
     "在小红书联系主办方报名，需要登录小红书查看"
    ],
    "featured": true,
-   "checked": "2026年12月30日"
-  },
-  {
-   "id": "jcs-annual-0116",
-   "title": "跑团年会晚餐和游戏夜",
-   "date": "2027-01-16",
-   "start": "16:00",
-   "end": "21:00",
-   "venue": "Canopy by Hilton Jersey City 宴会厅",
-   "area": "",
-   "city": "Jersey City",
-   "state": "NJ",
-   "host": "Jersey City Squad",
-   "price": "$45，含晚餐",
-   "url": "https://www.xiaohongshu.com/search_result?keyword=Jersey%20City%20Squad%20%E5%B9%B4%E4%BC%9A",
-   "category": "饭局聚会",
-   "blurb": "Jersey City 华人跑团的年会，有晚餐、比划猜词、可乐品鉴等游戏和年度颁奖。",
-   "notes": [
-    "主要面向跑团队友，新朋友报名前先问主办方",
-    "报名入口在小红书原帖里，需要登录小红书查看"
-   ],
-   "featured": false,
    "checked": "2026年12月30日"
   },
   {
@@ -996,16 +846,6 @@
    "name": "幽默小区",
    "about": "2013 年从北京起家的脱口秀俱乐部，现在也在纽约。",
    "url": "https://www.eventbrite.com/o/the-humor-section-120890653107"
-  },
-  {
-   "name": "纽约新蜂跑团",
-   "about": "纽约的华人跑团，中央公园和 Jersey City 每周都有团跑。",
-   "url": "https://www.heylo.com/g/b7bf1310-ca40-4d4d-9da5-2b7f4f3c197e"
-  },
-  {
-   "name": "Jersey City Squad",
-   "about": "以 Jersey City 为基地的华人跑团，常沿河跑到 Weehawken。",
-   "url": "https://www.xiaohongshu.com/search_result?keyword=Jersey%20City%20Squad"
   },
   {
    "name": "顶好喜剧",
