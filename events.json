@@ -1,49 +1,6 @@
 {
  "events": [
   {
-   "id": "tu-drink-05",
-   "title": "盲盒酒局：跨年倒数夜",
-   "date": "2026-12-31",
-   "start": "22:00",
-   "end": "",
-   "venue": "确认后公布地址",
-   "area": "曼哈顿",
-   "city": "New York",
-   "host": "Table Unknown",
-   "price": "$20，酒水另付",
-   "url": "https://luma.com/9mn7kb7x",
-   "category": "饭局聚会",
-   "blurb": "跨年夜的小组酒局，按兴趣把五到七位陌生人分到一桌，聊聊过去一年，再一起倒数。",
-   "notes": [
-    "需要主办方审核，配桌成功才扣款",
-    "满 21 岁",
-    "页面写 22:00 开始，主办方日历写 20:30，以确认通知为准"
-   ],
-   "featured": true,
-   "checked": "2026年12月31日"
-  },
-  {
-   "id": "929-nye",
-   "title": "华语流行对战粤语流行跨年夜",
-   "date": "2026-12-31",
-   "start": "22:00",
-   "end": "02:00",
-   "venue": "56 E 41st St, Hue House",
-   "area": "Midtown East",
-   "city": "New York",
-   "host": "929",
-   "price": "早鸟 $68，普通票 $75",
-   "url": "https://ma.to/event/mando-pop-vs-canto-pop-nye-31-dec-2026",
-   "category": "音乐现场",
-   "blurb": "五位 DJ 分成国语和粤语两边轮流放歌，周杰伦、陈奕迅、蔡依林都在歌单里，还有台式夜市小吃。",
-   "notes": [
-    "票里含六枚代币",
-    "可能另收手续费和税"
-   ],
-   "featured": true,
-   "checked": "2026年12月30日"
-  },
-  {
    "id": "tu-dinner-27",
    "title": "盲盒饭局：2027年的第一顿饭",
    "date": "2027-01-01",
@@ -61,7 +18,7 @@
     "需要主办方审核，配桌成功才扣款"
    ],
    "featured": true,
-   "checked": "2026年12月31日"
+   "checked": "2027年1月1日"
   },
   {
    "id": "crazylaugh-201",
@@ -123,7 +80,7 @@
     "主要面向在纽约科技行业工作的人"
    ],
    "featured": false,
-   "checked": "2026年12月31日"
+   "checked": "2027年1月1日"
   },
   {
    "id": "accent-film",
@@ -144,7 +101,7 @@
     "含酒水和小食"
    ],
    "featured": false,
-   "checked": "2026年12月31日"
+   "checked": "2027年1月1日"
   },
   {
    "id": "tu-dinner-29",
@@ -165,7 +122,7 @@
     "主办方说明这不是相亲局，有伴侣也能来"
    ],
    "featured": true,
-   "checked": "2026年12月31日"
+   "checked": "2027年1月1日"
   },
   {
    "id": "liubai-liberty",
@@ -186,7 +143,7 @@
     "需要审核，要求提前读完"
    ],
    "featured": false,
-   "checked": "2026年12月31日"
+   "checked": "2027年1月1日"
   },
   {
    "id": "xinsheng-pop",
@@ -206,7 +163,7 @@
     "需要主办方审核"
    ],
    "featured": true,
-   "checked": "2026年12月31日"
+   "checked": "2027年1月1日"
   },
   {
    "id": "crazylaugh-202",
@@ -251,7 +208,7 @@
     "票价含一杯鸡尾酒"
    ],
    "featured": true,
-   "checked": "2026年12月31日"
+   "checked": "2027年1月1日"
   },
   {
    "id": "xinsheng-musical",
@@ -271,7 +228,7 @@
     "结束时间见报名页"
    ],
    "featured": false,
-   "checked": "2026年12月31日"
+   "checked": "2027年1月1日"
   },
   {
    "id": "faye-wong",
@@ -314,7 +271,7 @@
     "要求提前读完"
    ],
    "featured": false,
-   "checked": "2026年12月31日"
+   "checked": "2027年1月1日"
   },
   {
    "id": "tu-dinner-30",
@@ -334,7 +291,7 @@
     "需要主办方审核，配桌成功才扣款"
    ],
    "featured": true,
-   "checked": "2026年12月31日"
+   "checked": "2027年1月1日"
   },
   {
    "id": "rachel47",
@@ -376,7 +333,7 @@
     "提前 48 小时交稿"
    ],
    "featured": false,
-   "checked": "2026年12月31日"
+   "checked": "2027年1月1日"
   },
   {
    "id": "liubai-android",
@@ -397,7 +354,7 @@
     "要求提前读完"
    ],
    "featured": false,
-   "checked": "2026年12月31日"
+   "checked": "2027年1月1日"
   },
   {
    "id": "hotsour-date-01-01",
