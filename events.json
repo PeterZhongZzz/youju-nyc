@@ -38,7 +38,7 @@
     "13:30 入场"
    ],
    "featured": true,
-   "checked": "2026年12月30日"
+   "checked": "2027年1月1日"
   },
   {
    "id": "crazylaugh-podcast",
@@ -59,7 +59,7 @@
     "建议提前半小时到"
    ],
    "featured": true,
-   "checked": "2026年12月30日"
+   "checked": "2027年1月1日"
   },
   {
    "id": "tu-dinner-28",
@@ -185,7 +185,7 @@
     "不退票"
    ],
    "featured": false,
-   "checked": "2026年12月30日"
+   "checked": "2027年1月1日"
   },
   {
    "id": "tu-singles-04",
@@ -250,7 +250,7 @@
     "页面为英文，票价见原页面"
    ],
    "featured": false,
-   "checked": "2026年12月30日"
+   "checked": "2027年1月1日"
   },
   {
    "id": "liubai-galaxy",
@@ -267,6 +267,7 @@
    "category": "文化读书",
    "blurb": "中文共读宫泽贤治的《银河铁道之夜》，约三小时能读完，欢迎不同角度的解读。",
    "notes": [
+    "名额已满，目前只能加入候补",
     "名额已满，可以排候补",
     "要求提前读完"
    ],
@@ -312,7 +313,7 @@
     "主办方说明要去剧场官网购票，别按 Eventbrite 上的标价买"
    ],
    "featured": true,
-   "checked": "2026年12月30日"
+   "checked": "2027年1月1日"
   },
   {
    "id": "liubai-writing",
@@ -329,6 +330,7 @@
    "category": "文化读书",
    "blurb": "六到十人的中文写作交流，提前投稿，现场随机抽读三篇，作者可以匿名。",
    "notes": [
+    "名额已满，目前只能加入候补",
     "名额已满，可以排候补",
     "提前 48 小时交稿"
    ],
@@ -350,6 +352,7 @@
    "category": "文化读书",
    "blurb": "共读菲利普·迪克的科幻小说，聊共情、记忆的真假，和人工智能时代怎么理解人。",
    "notes": [
+    "名额已满，目前只能加入候补",
     "名额已满，可以排候补",
     "要求提前读完"
    ],
@@ -376,7 +379,7 @@
     "页面另写了 358 W 44th St，以票面地址为准"
    ],
    "featured": false,
-   "checked": "2026年12月30日"
+   "checked": "2027年1月1日"
   },
   {
    "id": "hotsour-date-01-08",
@@ -398,7 +401,7 @@
     "页面另写了 358 W 44th St，以票面地址为准"
    ],
    "featured": false,
-   "checked": "2026年12月30日"
+   "checked": "2027年1月1日"
   },
   {
    "id": "hotsour-date-01-15",
@@ -420,7 +423,7 @@
     "页面另写了 358 W 44th St，以票面地址为准"
    ],
    "featured": false,
-   "checked": "2026年12月30日"
+   "checked": "2027年1月1日"
   },
   {
    "id": "hotsour-date-01-22",
@@ -442,7 +445,7 @@
     "页面另写了 358 W 44th St，以票面地址为准"
    ],
    "featured": false,
-   "checked": "2026年12月30日"
+   "checked": "2027年1月1日"
   },
   {
    "id": "hotsour-date-01-29",
@@ -464,7 +467,7 @@
     "页面另写了 358 W 44th St，以票面地址为准"
    ],
    "featured": false,
-   "checked": "2026年12月30日"
+   "checked": "2027年1月1日"
   },
   {
    "id": "compango-0103",
@@ -484,7 +487,7 @@
     "在小红书私信主办方报名，需要登录小红书查看"
    ],
    "featured": true,
-   "checked": "2026年12月30日"
+   "checked": "2027年1月1日"
   },
   {
    "id": "hibox-0101",
@@ -505,7 +508,7 @@
     "在小红书私信主办方报名，需要登录小红书查看"
    ],
    "featured": false,
-   "checked": "2026年12月30日"
+   "checked": "2027年1月1日"
   },
   {
    "id": "mimi-0103",
@@ -526,7 +529,7 @@
     "不能退票，可以转给朋友"
    ],
    "featured": false,
-   "checked": "2026年12月30日"
+   "checked": "2027年1月1日"
   },
   {
    "id": "mimi-0110",
@@ -589,7 +592,7 @@
     "在小红书联系主办方报名，需要登录小红书查看"
    ],
    "featured": false,
-   "checked": "2026年12月30日"
+   "checked": "2027年1月1日"
   },
   {
    "id": "hibox-0108",
@@ -610,7 +613,7 @@
     "在小红书联系主办方报名，需要登录小红书查看"
    ],
    "featured": true,
-   "checked": "2026年12月30日"
+   "checked": "2027年1月1日"
   },
   {
    "id": "hibox-0109",
@@ -632,7 +635,7 @@
     "在小红书联系主办方报名，需要登录小红书查看"
    ],
    "featured": false,
-   "checked": "2026年12月30日"
+   "checked": "2027年1月1日"
   },
   {
    "id": "singles-fair-0116",
@@ -655,7 +658,7 @@
     "在小红书联系主办方报名，需要登录小红书查看"
    ],
    "featured": true,
-   "checked": "2026年12月30日"
+   "checked": "2027年1月1日"
   },
   {
    "id": "dingho-0130",
@@ -676,7 +679,7 @@
     "票价已含手续费"
    ],
    "featured": true,
-   "checked": "2026年12月30日"
+   "checked": "2027年1月1日"
   },
   {
    "id": "liang-haiyuan-0214",
@@ -696,7 +699,7 @@
     "票价是 12 月 30 日查看时的最低价，会变动"
    ],
    "featured": false,
-   "checked": "2026年12月30日"
+   "checked": "2027年1月1日"
   },
   {
    "id": "mimi-studio-0102",
@@ -718,7 +721,7 @@
     "场地在长岛市"
    ],
    "featured": false,
-   "checked": "2026年12月30日"
+   "checked": "2027年1月1日"
   },
   {
    "id": "mimi-studio-0103",
@@ -740,7 +743,201 @@
     "场地在长岛市"
    ],
    "featured": false,
-   "checked": "2026年12月30日"
+   "checked": "2027年1月1日"
+  },
+  {
+   "id": "hibox-0102",
+   "title": "盲盒酒局：Speakeasy 微醺夜",
+   "date": "2027-01-02",
+   "start": "21:00",
+   "end": "23:00",
+   "venue": "9 Doyers St, Apotheke Chinatown",
+   "area": "华埠",
+   "city": "New York",
+   "host": "HiBox",
+   "price": "价格问主办方",
+   "url": "https://www.xiaohongshu.com/search_result?keyword=HiBox%20%E7%BA%BD%E7%BA%A6%E7%9B%B2%E7%9B%92%E9%A5%AD%E5%B1%80",
+   "category": "饭局聚会",
+   "blurb": "新年第一个周六，在华埠的鸡尾酒吧和陌生人喝一杯。",
+   "notes": [
+    "在小红书联系主办方报名，需要登录小红书查看"
+   ],
+   "featured": true,
+   "checked": "2027年1月1日"
+  },
+  {
+   "id": "crazylaugh-203",
+   "title": "中文脱口秀开放麦第203场",
+   "date": "2027-01-16",
+   "start": "14:00",
+   "end": "15:30",
+   "venue": "12 Saint Marks Pl, St. Marks Comedy Club",
+   "area": "East Village",
+   "city": "New York",
+   "host": "拉疯喜剧",
+   "price": "$9.57 起",
+   "url": "https://www.eventbrite.com/e/crazylaugh-open-mic-no-203-at-st-marks-comedy-club-tickets-2008099633059",
+   "category": "脱口秀演出",
+   "blurb": "周六下午一个半小时的中文开放麦，新老演员轮流上台。",
+   "notes": [
+    "13:30 入场",
+    "不可退票"
+   ],
+   "featured": false,
+   "checked": "2027年1月1日"
+  },
+  {
+   "id": "yoyo-0108",
+   "title": "珍珠玉石首饰工作坊",
+   "date": "2027-01-08",
+   "start": "19:00",
+   "end": "",
+   "venue": "34-18 Northern Blvd #102, Grace Aesthetic",
+   "area": "Long Island City",
+   "city": "Queens",
+   "host": "FINDINGYOYO",
+   "price": "价格问主办方",
+   "url": "https://www.xiaohongshu.com/search_result?keyword=FINDINGYOYO",
+   "category": "手作美食",
+   "blurb": "从两百多种珍珠、玉石和干花里挑材料，做一条手链、项链或一对耳环。",
+   "notes": [
+    "当天下午 2 点还有一场",
+    "场地在长岛市",
+    "在小红书联系主办方报名，需要登录小红书查看"
+   ],
+   "featured": false,
+   "checked": "2027年1月1日"
+  },
+  {
+   "id": "yoyo-0109",
+   "title": "珍珠玉石首饰工作坊",
+   "date": "2027-01-09",
+   "start": "11:00",
+   "end": "",
+   "venue": "34-18 Northern Blvd #102, Grace Aesthetic",
+   "area": "Long Island City",
+   "city": "Queens",
+   "host": "FINDINGYOYO",
+   "price": "价格问主办方",
+   "url": "https://www.xiaohongshu.com/search_result?keyword=FINDINGYOYO",
+   "category": "手作美食",
+   "blurb": "从两百多种珍珠、玉石和干花里挑材料，做一条手链、项链或一对耳环。",
+   "notes": [
+    "当天晚上 7 点还有一场",
+    "场地在长岛市",
+    "在小红书联系主办方报名，需要登录小红书查看"
+   ],
+   "featured": false,
+   "checked": "2027年1月1日"
+  },
+  {
+   "id": "yoyo-silver-0109",
+   "title": "银黏土首饰工作坊",
+   "date": "2027-01-09",
+   "start": "14:00",
+   "end": "18:00",
+   "venue": "34-18 Northern Blvd #102, Grace Aesthetic",
+   "area": "Long Island City",
+   "city": "Queens",
+   "host": "FINDINGYOYO",
+   "price": "价格问主办方",
+   "url": "https://www.xiaohongshu.com/search_result?keyword=FINDINGYOYO",
+   "category": "手作美食",
+   "blurb": "用银黏土捏出自己的首饰，烧成真银，当天戴回家。",
+   "notes": [
+    "可选 5 克或 7 克",
+    "场地在长岛市",
+    "在小红书联系主办方报名，需要登录小红书查看"
+   ],
+   "featured": false,
+   "checked": "2027年1月1日"
+  },
+  {
+   "id": "yoyo-0110",
+   "title": "珍珠玉石首饰工作坊",
+   "date": "2027-01-10",
+   "start": "10:00",
+   "end": "",
+   "venue": "34-18 Northern Blvd #102, Grace Aesthetic",
+   "area": "Long Island City",
+   "city": "Queens",
+   "host": "FINDINGYOYO",
+   "price": "价格问主办方",
+   "url": "https://www.xiaohongshu.com/search_result?keyword=FINDINGYOYO",
+   "category": "手作美食",
+   "blurb": "从两百多种珍珠、玉石和干花里挑材料，做一条手链、项链或一对耳环。",
+   "notes": [
+    "场地在长岛市",
+    "在小红书联系主办方报名，需要登录小红书查看"
+   ],
+   "featured": false,
+   "checked": "2027年1月1日"
+  },
+  {
+   "id": "silent-reading-37",
+   "title": "一起安静读书第37期",
+   "date": "2027-01-16",
+   "start": "13:00",
+   "end": "15:00",
+   "venue": "Brookfield Place 二楼走廊，Hudson Eats 旁边",
+   "area": "曼哈顿下城",
+   "city": "New York",
+   "host": "Silent Reading 安静读书",
+   "price": "免报名",
+   "url": "https://www.xiaohongshu.com/search_result?keyword=Silent%20Reading%20%E7%BA%BD%E7%BA%A6%E5%91%A8%E6%9C%AB%20%E4%B8%80%E8%B5%B7%E5%AE%89%E9%9D%99%E8%AF%BB%E4%B9%A6",
+   "category": "文化读书",
+   "blurb": "自带一本书，安静读一小时，前后可以聊聊天。",
+   "notes": [
+    "无需报名，现场先到先得，限 8 人",
+    "13:30 准时开始安静阅读，迟到请等 14:30 的交流时间",
+    "详情在小红书，需要登录查看"
+   ],
+   "featured": false,
+   "checked": "2027年1月1日"
+  },
+  {
+   "id": "929-0111",
+   "title": "邓紫棋爵士夜",
+   "date": "2027-01-11",
+   "start": "19:00",
+   "end": "",
+   "venue": "56 E 41st St, 2nd Fl, Hue House",
+   "area": "中城",
+   "city": "New York",
+   "host": "929",
+   "price": "$10 音乐费",
+   "url": "https://resy.com/cities/new-york-ny/venues/929/events/929-jazz-club-g-e-m-night-2027-01-11-6",
+   "category": "音乐现场",
+   "blurb": "现场乐队用爵士重新编排邓紫棋的歌，April Wu 主唱。",
+   "notes": [
+    "当晚两场，19:00 和 21:00",
+    "每人收 $10 音乐费，酒水另付",
+    "通过 Resy 订位"
+   ],
+   "featured": true,
+   "checked": "2027年1月1日"
+  },
+  {
+   "id": "929-0125",
+   "title": "王若琳爵士夜",
+   "date": "2027-01-25",
+   "start": "19:00",
+   "end": "",
+   "venue": "56 E 41st St, 2nd Fl, Hue House",
+   "area": "中城",
+   "city": "New York",
+   "host": "929",
+   "price": "$10 音乐费",
+   "url": "https://resy.com/cities/new-york-ny/venues/929/events/929-jazz-club-joanna-wang-night-2027-01-25-6",
+   "category": "音乐现场",
+   "blurb": "现场乐队演绎王若琳的作品，Elena Hu 主唱。",
+   "notes": [
+    "当晚两场，19:00 和 21:00",
+    "每人收 $10 音乐费，酒水另付",
+    "通过 Resy 订位"
+   ],
+   "featured": false,
+   "checked": "2027年1月1日"
   }
  ],
  "hosts": [
@@ -791,8 +988,8 @@
   },
   {
    "name": "929",
-   "about": "中城的华语流行酒吧，放国语和粤语老歌。",
-   "url": "https://ma.to/event/mando-pop-vs-canto-pop-nye-31-dec-2026"
+   "about": "中城的华语流行酒吧，放国语和粤语老歌，周一有爵士现场。",
+   "url": "https://929nyc.com/jazz"
   },
   {
    "name": "第七感研究所",
@@ -818,6 +1015,16 @@
    "name": "小D情感快闪站",
    "about": "在纽约办单身交友活动。",
    "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%8FD%E6%83%85%E6%84%9F%E5%BF%AB%E9%97%AA%E7%AB%99"
+  },
+  {
+   "name": "FINDINGYOYO",
+   "about": "波士顿的珠宝工作室，偶尔来纽约办珍珠和银饰工作坊。",
+   "url": "https://www.findingyoyo.com/"
+  },
+  {
+   "name": "Silent Reading 安静读书",
+   "about": "周末在曼哈顿下城一起安静读书的小型读书会。",
+   "url": "https://www.xiaohongshu.com/search_result?keyword=Silent%20Reading%20%E7%BA%BD%E7%BA%A6%E5%91%A8%E6%9C%AB%20%E4%B8%80%E8%B5%B7%E5%AE%89%E9%9D%99%E8%AF%BB%E4%B9%A6"
   }
  ]
 }
