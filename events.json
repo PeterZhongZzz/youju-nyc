@@ -1,26 +1,6 @@
 {
  "events": [
   {
-   "id": "tu-dinner-27",
-   "title": "盲盒饭局：2027年的第一顿饭",
-   "date": "2027-01-01",
-   "start": "19:00",
-   "end": "21:00",
-   "venue": "确认后公布餐厅",
-   "area": "曼哈顿",
-   "city": "New York",
-   "host": "Table Unknown",
-   "price": "$20，餐费另付",
-   "url": "https://luma.com/ps88zrfm",
-   "category": "饭局聚会",
-   "blurb": "元旦当晚的陌生人拼桌晚餐，每桌五到七人，聊新一年的期待，也聊想改掉的习惯。",
-   "notes": [
-    "需要主办方审核，配桌成功才扣款"
-   ],
-   "featured": true,
-   "checked": "2027年1月1日"
-  },
-  {
    "id": "crazylaugh-201",
    "title": "2027第一笑：中文脱口秀开放麦",
    "date": "2027-01-02",
@@ -80,7 +60,7 @@
     "主要面向在纽约科技行业工作的人"
    ],
    "featured": false,
-   "checked": "2027年1月1日"
+   "checked": "2027年1月2日"
   },
   {
    "id": "accent-film",
@@ -101,7 +81,7 @@
     "含酒水和小食"
    ],
    "featured": false,
-   "checked": "2027年1月1日"
+   "checked": "2027年1月2日"
   },
   {
    "id": "tu-dinner-29",
@@ -122,7 +102,7 @@
     "主办方说明这不是相亲局，有伴侣也能来"
    ],
    "featured": true,
-   "checked": "2027年1月1日"
+   "checked": "2027年1月2日"
   },
   {
    "id": "liubai-liberty",
@@ -143,7 +123,7 @@
     "需要审核，要求提前读完"
    ],
    "featured": false,
-   "checked": "2027年1月1日"
+   "checked": "2027年1月2日"
   },
   {
    "id": "xinsheng-pop",
@@ -163,7 +143,7 @@
     "需要主办方审核"
    ],
    "featured": true,
-   "checked": "2027年1月1日"
+   "checked": "2027年1月2日"
   },
   {
    "id": "crazylaugh-202",
@@ -207,7 +187,7 @@
     "票价含一杯鸡尾酒"
    ],
    "featured": true,
-   "checked": "2027年1月1日"
+   "checked": "2027年1月2日"
   },
   {
    "id": "xinsheng-musical",
@@ -227,7 +207,7 @@
     "结束时间见报名页"
    ],
    "featured": false,
-   "checked": "2027年1月1日"
+   "checked": "2027年1月2日"
   },
   {
    "id": "faye-wong",
@@ -270,7 +250,7 @@
     "要求提前读完"
    ],
    "featured": false,
-   "checked": "2027年1月1日"
+   "checked": "2027年1月2日"
   },
   {
    "id": "tu-dinner-30",
@@ -290,7 +270,7 @@
     "需要主办方审核，配桌成功才扣款"
    ],
    "featured": true,
-   "checked": "2027年1月1日"
+   "checked": "2027年1月2日"
   },
   {
    "id": "rachel47",
@@ -332,7 +312,7 @@
     "提前 48 小时交稿"
    ],
    "featured": false,
-   "checked": "2027年1月1日"
+   "checked": "2027年1月2日"
   },
   {
    "id": "liubai-android",
@@ -353,29 +333,7 @@
     "要求提前读完"
    ],
    "featured": false,
-   "checked": "2027年1月1日"
-  },
-  {
-   "id": "hotsour-date-01-01",
-   "title": "蒙眼约会现场秀《我们约会吧》",
-   "date": "2027-01-01",
-   "start": "19:30",
-   "end": "",
-   "venue": "62 William St",
-   "area": "Financial District",
-   "city": "New York",
-   "host": "酸辣喜剧",
-   "price": "$23.18 起",
-   "url": "https://www.eventbrite.com/e/speed-dating-show-comedy-tickets-2007339948823",
-   "category": "单身交友",
-   "blurb": "蒙眼相亲加喜剧的现场秀，嘉宾先聊天，愿意继续才摘眼罩，观众可以提问。",
-   "notes": [
-    "主办方写明每周五演出，下单时确认选的是这一天",
-    "入场即同意现场录影",
-    "页面另写了 358 W 44th St，以票面地址为准"
-   ],
-   "featured": false,
-   "checked": "2027年1月1日"
+   "checked": "2027年1月2日"
   },
   {
    "id": "hotsour-date-01-08",
@@ -483,27 +441,6 @@
     "在小红书私信主办方报名，需要登录小红书查看"
    ],
    "featured": true,
-   "checked": "2027年1月1日"
-  },
-  {
-   "id": "hibox-0101",
-   "title": "盲盒饭局：十二星座轻游戏局",
-   "date": "2027-01-01",
-   "start": "19:00",
-   "end": "",
-   "venue": "前一天公布餐厅",
-   "area": "",
-   "city": "New York",
-   "host": "HiBox",
-   "price": "价格问主办方",
-   "url": "https://www.xiaohongshu.com/search_result?keyword=HiBox%20%E7%BA%BD%E7%BA%A6%E7%9B%B2%E7%9B%92%E9%A5%AD%E5%B1%80",
-   "category": "饭局聚会",
-   "blurb": "每人抽一张星座卡开场，按问卷配桌，五到八人一桌，散场前猜猜别人拿的是哪张。",
-   "notes": [
-    "正文写 19:00，海报写 20:00，报名时先问清楚",
-    "在小红书私信主办方报名，需要登录小红书查看"
-   ],
-   "featured": false,
    "checked": "2027年1月1日"
   },
   {
