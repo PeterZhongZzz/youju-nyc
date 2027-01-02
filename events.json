@@ -139,7 +139,7 @@
    "category": "文化读书",
    "blurb": "中文共读约翰·穆勒的《论自由》，讨论个人自由的边界。",
    "notes": [
-    "12 月 30 日查看时名额已接近满",
+    "1 月 1 日晚查看时只剩 1 个名额",
     "需要审核，要求提前读完"
    ],
    "featured": false,
@@ -197,12 +197,11 @@
    "area": "曼哈顿",
    "city": "New York",
    "host": "Table Unknown",
-   "price": "早鸟 $48，普通票 $58",
+   "price": "$58",
    "url": "https://luma.com/51155nkl",
    "category": "单身交友",
    "blurb": "二十人的单身鸡尾酒夜，十轮一对一，每轮八分钟，双方都有意才会互相通知。",
    "notes": [
-    "早鸟价到 1 月 1 日 17:00",
     "报名 1 月 12 日 17:00 截止，需要审核",
     "满 21 岁，带有效证件",
     "票价含一杯鸡尾酒"
@@ -268,7 +267,6 @@
    "blurb": "中文共读宫泽贤治的《银河铁道之夜》，约三小时能读完，欢迎不同角度的解读。",
    "notes": [
     "名额已满，目前只能加入候补",
-    "名额已满，可以排候补",
     "要求提前读完"
    ],
    "featured": false,
@@ -331,7 +329,6 @@
    "blurb": "六到十人的中文写作交流，提前投稿，现场随机抽读三篇，作者可以匿名。",
    "notes": [
     "名额已满，目前只能加入候补",
-    "名额已满，可以排候补",
     "提前 48 小时交稿"
    ],
    "featured": false,
@@ -353,7 +350,6 @@
    "blurb": "共读菲利普·迪克的科幻小说，聊共情、记忆的真假，和人工智能时代怎么理解人。",
    "notes": [
     "名额已满，目前只能加入候补",
-    "名额已满，可以排候补",
     "要求提前读完"
    ],
    "featured": false,
@@ -935,6 +931,48 @@
     "当晚两场，19:00 和 21:00",
     "每人收 $10 音乐费，酒水另付",
     "通过 Resy 订位"
+   ],
+   "featured": false,
+   "checked": "2027年1月1日"
+  },
+  {
+   "id": "jess-lee-0226",
+   "title": "李佳薇纽约演唱会",
+   "date": "2027-02-26",
+   "start": "20:00",
+   "end": "",
+   "venue": "610 W 56th St, Terminal 5",
+   "area": "中城",
+   "city": "New York",
+   "host": "Terminal 5",
+   "price": "见购票页",
+   "url": "https://www.axs.com/events/1732815/jess-lee-tickets",
+   "category": "音乐现场",
+   "blurb": "马来西亚华语歌手李佳薇的北美巡演纽约站。",
+   "notes": [
+    "19:00 开始入场",
+    "转售票可能高于原价，买之前看清楚"
+   ],
+   "featured": false,
+   "checked": "2027年1月1日"
+  },
+  {
+   "id": "a-lin-0305",
+   "title": "A-Lin 黄丽玲《Journey》世界巡演",
+   "date": "2027-03-05",
+   "start": "20:00",
+   "end": "",
+   "venue": "4 Pennsylvania Plaza, Infosys Theater at MSG",
+   "area": "中城",
+   "city": "New York",
+   "host": "Infosys Theater at MSG",
+   "price": "见购票页",
+   "url": "https://www.msg.com/events-tickets/a-lin-the-theater-at-msg-march-2027/3B006588A46D2756",
+   "category": "音乐现场",
+   "blurb": "华语歌手 A-Lin 的世界巡演纽约站，在麦迪逊广场花园旁的剧院。",
+   "notes": [
+    "19:00 开始入场",
+    "从第七大道 31 街和 33 街之间的入口进场"
    ],
    "featured": false,
    "checked": "2027年1月1日"
